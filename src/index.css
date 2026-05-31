@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Zilla+Slab:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --ink: #21232B;
+  --ink2: #262934;
+  --bone: #ECE6DA;
+  --amber: #C8771F;
+  --amber-soft: #d4923e;
+  --cream: #F4F0E8;
+  --muted: #9a958d;
+  --tx: #2E2C32;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--ink);
+  color: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
