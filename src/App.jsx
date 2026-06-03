@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import './App.css'
 
 const FORMSPREE_URL = 'https://formspree.io/f/xjgzdqpe'
@@ -383,6 +384,7 @@ export default function App() {
         <div className="footer-brand"><b>Allegedly</b></div>
         <div className="footer-personal">a TBDK game</div>
       </footer>
+      <Analytics />
     </>
   )
 }
